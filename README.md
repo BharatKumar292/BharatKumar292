@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Bharat Kumar - Data Engineer" width="100%" />
+</p>
+
 # Hi 👋, I'm Bharat Kumar
 
 ### Computer Science Student | Data Science & Machine Learning Enthusiast
