@@ -116,7 +116,7 @@ Digital circuit design and simulation using NI Multisim, covering logic gates, c
 
 <div align="center">
   
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BharatKumar292&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=BharatKumar292&theme=dark&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
