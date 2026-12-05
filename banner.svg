@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1342 559" width="100%" role="img" aria-label="Bharat Kumar, Data Engineer" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2034"/>
+      <stop offset="1" stop-color="#0f1424"/>
+    </linearGradient>
+    <linearGradient id="tri" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151b2e"/>
+      <stop offset="1" stop-color="#0d111c"/>
+    </linearGradient>
+    <linearGradient id="goldline" gradientUnits="userSpaceOnUse" x1="330" y1="230" x2="640" y2="530">
+      <stop offset="0" stop-color="#c8891a" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#ffd36b"/>
+      <stop offset="1" stop-color="#c8891a" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9a21b" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#e8b43a"/>
+      <stop offset="1" stop-color="#ffd36b"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="690" y1="0" x2="1190" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ffd98a"/>
+      <stop offset="0.58" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-560 0; 560 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#e8b43a"/>
+    </pattern>
+    <clipPath id="dotClip"><polygon points="50,40 330,300 120,520 50,520"/></clipPath>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <style>
+    .name { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 80px; letter-spacing: 1px; animation: rise 1.4s ease-out both; }
+    .role { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 27px; letter-spacing: 9px; fill: #d9a21b; animation: fade 2s ease-out 0.6s both; }
+    .in { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 30px; fill: #fff; }
+    @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    .tw { animation: twinkle 3s ease-in-out infinite; }
+    .tw2 { animation: twinkle 2.2s ease-in-out infinite 0.8s; }
+    .tw3 { animation: twinkle 4s ease-in-out infinite 1.5s; }
+    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- background -->
+  <rect width="1342" height="559" fill="#080b13"/>
+  <rect x="50" y="28" width="1262" height="505" rx="6" fill="#0d111c"/>
+
+  <!-- diagonal shapes -->
+  <polygon points="200,28 670,28 360,250" fill="url(#tri)"/>
+  <polygon points="110,28 215,28 760,530 640,530" fill="url(#band)"/>
+  <polygon points="415,260 540,330 745,530 640,530" fill="#10162a" opacity="0.8"/>
+
+  <!-- dotted pattern -->
+  <g clip-path="url(#dotClip)">
+    <rect x="50" y="28" width="300" height="505" fill="url(#dots)" opacity="0.7">
+      <animate attributeName="opacity" values="0.35;0.8;0.35" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- gold diagonal lines -->
+  <line x1="340" y1="240" x2="640" y2="530" stroke="url(#goldline)" stroke-width="3" filter="url(#glow)"/>
+  <line x1="150" y1="530" x2="345" y2="335" stroke="#d9a21b" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.5s" repeatCount="indefinite"/>
+  </line>
+  <line x1="205" y1="530" x2="372" y2="364" stroke="#d9a21b" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.5s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- glow spark travelling on diagonal -->
+  <circle r="5" fill="#ffe7a3" filter="url(#glow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M340,240 L640,530"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="365" cy="262" rx="50" ry="18" fill="#e8a820" opacity="0.35" filter="url(#soft)" transform="rotate(44 365 262)">
+    <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- frame -->
+  <path d="M745 95 H1135 Q1160 95 1175 115 L1275 245 Q1290 270 1275 295 L1190 440 Q1170 470 1140 470 H830" fill="none" stroke="url(#frame)" stroke-width="2.5" opacity="0.8"/>
+  <path d="M745 95 H1135 Q1160 95 1175 115 L1275 245 Q1290 270 1275 295 L1190 440 Q1170 470 1140 470 H830" pathLength="1000" fill="none" stroke="#ffe08a" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 910" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <ellipse cx="1070" cy="93" rx="70" ry="7" fill="#ffc94d" opacity="0.7" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- corner dots -->
+  <g fill="#e8b43a">
+    <circle class="tw" cx="1247" cy="68" r="2"/><circle class="tw2" cx="1261" cy="68" r="2"/><circle class="tw3" cx="1275" cy="68" r="2"/>
+    <circle class="tw2" cx="1247" cy="82" r="2"/><circle class="tw3" cx="1261" cy="82" r="2"/><circle class="tw" cx="1275" cy="82" r="2"/>
+    <circle class="tw3" cx="1247" cy="96" r="2"/><circle class="tw" cx="1261" cy="96" r="2"/><circle class="tw2" cx="1275" cy="96" r="2"/>
+    <circle class="tw" cx="1212" cy="472" r="2"/><circle class="tw2" cx="1226" cy="472" r="2"/><circle class="tw3" cx="1240" cy="472" r="2"/><circle class="tw" cx="1254" cy="472" r="2"/><circle class="tw2" cx="1268" cy="472" r="2"/>
+    <circle class="tw3" cx="1212" cy="486" r="2"/><circle class="tw" cx="1226" cy="486" r="2"/><circle class="tw2" cx="1240" cy="486" r="2"/><circle class="tw3" cx="1254" cy="486" r="2"/><circle class="tw" cx="1268" cy="486" r="2"/>
+  </g>
+
+  <!-- name -->
+  <text class="name" x="945" y="252" text-anchor="middle" fill="url(#shine)">BHARAT KUMAR</text>
+
+  <!-- role -->
+  <g>
+    <line x1="688" y1="292" x2="780" y2="292" stroke="#d9a21b" stroke-width="1.5" stroke-dasharray="92" stroke-dashoffset="92">
+      <animate attributeName="stroke-dashoffset" from="92" to="0" dur="1.2s" begin="0.4s" fill="freeze"/>
+    </line>
+    <line x1="1110" y1="292" x2="1208" y2="292" stroke="#d9a21b" stroke-width="1.5" stroke-dasharray="98" stroke-dashoffset="98">
+      <animate attributeName="stroke-dashoffset" from="98" to="0" dur="1.2s" begin="0.4s" fill="freeze"/>
+    </line>
+    <circle cx="688" cy="292" r="4" fill="#ffc94d" filter="url(#glow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="1208" cy="292" r="4" fill="#ffc94d" filter="url(#glow)"><animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text class="role" x="950" y="301" text-anchor="middle">DATA ENGINEER</text>
+  </g>
+
+  <!-- icons -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="3s" repeatCount="indefinite"/>
+    <circle cx="862" cy="361" r="26" fill="#0d111c" stroke="#d9a21b" stroke-width="1.5"/>
+    <circle cx="862" cy="361" r="26" fill="none" stroke="#ffc94d" stroke-width="1.5">
+      <animate attributeName="r" values="26;38" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text class="in" x="862" y="371" text-anchor="middle">in</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+    <circle cx="937" cy="361" r="26" fill="#0d111c" stroke="#d9a21b" stroke-width="1.5"/>
+    <circle cx="937" cy="361" r="26" fill="none" stroke="#ffc94d" stroke-width="1.5">
+      <animate attributeName="r" values="26;38" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="none" stroke="#fff" stroke-width="2">
+      <ellipse cx="937" cy="351" rx="12" ry="5"/>
+      <path d="M925 351 v20 a12 5 0 0 0 24 0 v-20"/>
+      <path d="M925 358 a12 5 0 0 0 24 0"/>
+      <path d="M925 365 a12 5 0 0 0 24 0"/>
+    </g>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="3s" begin="1s" repeatCount="indefinite"/>
+    <circle cx="1013" cy="361" r="26" fill="#0d111c" stroke="#d9a21b" stroke-width="1.5"/>
+    <circle cx="1013" cy="361" r="26" fill="none" stroke="#ffc94d" stroke-width="1.5">
+      <animate attributeName="r" values="26;38" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 1013 361" to="360 1013 361" dur="8s" repeatCount="indefinite"/>
+      <circle cx="1013" cy="361" r="12" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4.7 4.7"/>
+      <circle cx="1013" cy="361" r="9" fill="none" stroke="#fff" stroke-width="3"/>
+      <circle cx="1013" cy="361" r="4" fill="#0d111c" stroke="#fff" stroke-width="2"/>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMzQ3NDYyZi0zYmQ1LTQxMjktODcwMy1mZmJhYzYwY2EyMmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO3AANkdZAEwc4YLhO8qTcsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozYTA0ZDBmZi1iOWRkLTRiYzYtYWY2Ny1iMzQ3MGFhYjgxZjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRjPooAzqcApKbZUuV5BziAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg77FG6SncTgk1mHTgCeS4Ud1JMbOrzr+r1ivviOReayykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMKObgPWVgc7Q4kysRrpYCUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBlfaV0rwnGcAw6h8GGjoR7iXwM2ghW7ZBmhZwbFMv5TZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSabZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIzNDc0NjJmLTNiZDUtNDEyOS04NzAzLWZmYmFjNjBjYTIyZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRkZjQ2YzgxLTdlMWMtNGExYi04MmQ5LTFlNTMwY2I1ZTU3ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDvsUbpKdxOCTWYdOAJ5LhR3Ukxs6vOv6vWK++I5F5rLKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsMlDAe/Mh+wl2sznYm+H+0dLYu4+DHuszUoTu2cOqzyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggotiyxgdz5DUjb0VkYtqhf3e+ykh3QK2fQqw0sG6JiR50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQM8DXXjKCgHiGYXfkdH14f565UlaRjLvHvIk0AVBDXxJGpgNRgf0N4mT1qZjSwZzg+LdCQ49VCWDpXOgMa8rzUE=</c2pa:manifest></metadata></svg>
