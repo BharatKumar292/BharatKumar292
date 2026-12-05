@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="./banner.svg" alt="Bharat Kumar - Data Engineer" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=BharatKumar292&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
 # Hi 👋, I'm Bharat Kumar
 
 ### Computer Science Student | Data Science & Machine Learning Enthusiast
